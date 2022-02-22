@@ -1,4 +1,4 @@
-มี shell script คำสั่งทั้งหมด ให้สามารถรันได้สะดวก อยู่ใน [/week1/script/curl.sh](/SSripilaipong/assignment-java-boot-camp/tree/main/week1/script)
+มี shell script คำสั่งทั้งหมด ให้สามารถรันได้สะดวก อยู่ใน [/week1/script/curl.sh](/SSripilaipong/assignment-java-boot-camp/tree/main/week1/script/curl.sh)
 
 #### 1. login เข้าระบบ และ store Authorization Token
 ```shell
