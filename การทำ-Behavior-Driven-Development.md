@@ -1,7 +1,7 @@
 # แนวคิด
 จาก User Story 1 User story อาจจะมีหลาย scenario เช่น `success case`, `failed case`
 
-ก็จะนำ scenario ต่าง ๆ มาเขียนเป็น acceptance test ด้วย ที่สามารถรันได้ (executable) และ domain expert สามารถอ่านได้รู้เรื่อง (เป็น domain-specific language)
+ก็จะนำ scenario ต่าง ๆ มาเขียนเป็น acceptance test ด้วย ที่**สามารถรันได้ (executable)** และ **domain expert สามารถอ่านได้รู้เรื่อง (เป็น domain-specific language)**
 
 **แล้วจึงค่อยทำการเขียนโค้ด แต่ละส่วนเพื่อทำให้ acceptance test ผ่าน คือให้พฤติกรรมที่เราต้องการ "drive" โค้ดท่ี่เราจะเขียน (เขียน test ก่อน ค่อยเขียนโค้ด)**
 
